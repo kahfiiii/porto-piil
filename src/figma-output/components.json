@@ -1,0 +1,68 @@
+{
+  "components": [
+    {
+      "id": "265:330",
+      "name": "Property 1=Default",
+      "description": "",
+      "key": "8d467a3064be09644ac1537016b4933a2079d7bd",
+      "containing_frame": "Navbar",
+      "page": "Portofolio",
+      "variant_props": {
+        "Property 1": "Default"
+      }
+    },
+    {
+      "id": "265:329",
+      "name": "Property 1=About us",
+      "description": "",
+      "key": "2ade069e8b50d071fff636059489382cfaf5afb2",
+      "containing_frame": "Navbar",
+      "page": "Portofolio",
+      "variant_props": {
+        "Property 1": "About us"
+      }
+    },
+    {
+      "id": "265:327",
+      "name": "Property 1=Work",
+      "description": "",
+      "key": "42beca0aa7669101aac15925b1876b3384c1f285",
+      "containing_frame": "Navbar",
+      "page": "Portofolio",
+      "variant_props": {
+        "Property 1": "Work"
+      }
+    },
+    {
+      "id": "265:328",
+      "name": "Property 1=UIUX",
+      "description": "",
+      "key": "29006d7c451855787a39258352e9378c7ab1f338",
+      "containing_frame": "Navbar",
+      "page": "Portofolio",
+      "variant_props": {
+        "Property 1": "UIUX"
+      }
+    },
+    {
+      "id": "265:975",
+      "name": "Property 1=Variant5",
+      "description": "",
+      "key": "79784b9a0cdd07736d29e6320462713aa28ac135",
+      "containing_frame": "Navbar",
+      "page": "Portofolio",
+      "variant_props": {
+        "Property 1": "Variant5"
+      }
+    }
+  ],
+  "component_sets": [
+    {
+      "id": "265:331",
+      "name": "Navbar",
+      "description": "",
+      "variants": [],
+      "key": "16f82ad94627591b76c67ef79047858b66d10edf"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+.home-page-wrapper {
+  width: 100%;
+  height: 100%;
+}
+
+.intro-splash-container {
+  position: relative;
+  width: 100%;
+  height: 1080px;
+  overflow: visible;
+  background-color: #F3F3F3;
+  transform-origin: top center;
+}
+
+/* Group 23 - Main Text Group */
+.group-23 {
+  position: absolute;
+  width: 692px;
+  height: 416px;
+  left: 614px;
+  top: 329px;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+}
+
+/* PORTO Group */
+.porto-group {
+  position: absolute;
+  width: 522px;
+  height: 238px;
+  left: 55px;
+  top: 0px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.porto-text {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 800;
+  font-size: 160px;
+  line-height: normal;
+  color: #075985;
+  display: inline-block;
+}
+
+.porto-logo {
+  height: 140px;
+  width: auto;
+  margin: 0 -10px;
+}
+
+/* FOLIO Group */
+.folio-group {
+  position: absolute;
+  width: 635px;
+  height: 317px;
+  left: 28px;
+  top: 99px;
+}
+
+.folio-text-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.folio-text {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 800;
+  font-size: 200px;
+  line-height: 317px;
+  background: linear-gradient(180deg, #F0C454 0%, #075985 64%, #F0C454 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+.folio-badge {
+  position: absolute;
+  width: 100px;
+  height: auto;
+  right: -30px;
+  top: 60px;
+  transform: rotate(-15deg);
+}
+
+/* Ensure centering on large screens */
+@media (min-width: 1920px) {
+  .intro-splash-container {
+    transform: none;
+  }
+}

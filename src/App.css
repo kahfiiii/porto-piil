@@ -1,38 +1,385 @@
-.App {
-  text-align: center;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
+.portfolio-page {
   min-height: 100vh;
+  background: #F7F3F3;
+  font-family: Poppins, -apple-system, Roboto, Helvetica, sans-serif;
+  overflow-x: hidden;
+}
+
+.navbar {
+  box-sizing: border-box;
+  position: relative; /* Fixed position is now handled by nav-scaling-wrapper in App.js */
+  width: 1713px; /* Reverted from 1880px */
+  height: 72px; /* Original: 72px */
+  left: 103px; /* Original: 103px */
+  top: 31px; /* Original: 31px */
   display: flex;
-  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 60px;
+  background: rgba(255, 255, 255, 0.15);
+  background: linear-gradient(263.57deg, rgba(240, 196, 84, 0.25) 10.17%, rgba(7, 89, 133, 0.45) 60.22%, rgba(240, 196, 84, 0.25) 103.12%);
+  box-shadow: 0px 20px 40px rgba(0, 0, 0, 0.1), inset 0px 0px 20px rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 100px;
+  z-index: 1000;
+  transition: all 0.3s ease;
+}
+
+.nav-left-placeholder {
+  width: 155px; /* Matches the approximate width of cta-button + padding to ensure true center for nav-links */
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 30px; /* Increased gap for better spacing */
+}
+
+.nav-item {
+  color: rgba(255, 255, 255, 0.7); /* Slightly transparent white */
+  font-family: 'Poppins', sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  text-decoration: none;
+  padding: 10px 15px;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.nav-item:hover {
+  color: #FFFFFF; /* Pure white */
+  font-weight: 700; /* Bold */
+  transform: translateY(-1px);
+}
+
+.nav-item.active {
+  font-weight: 700;
+  color: #FFFFFF;
+}
+
+.cta-button {
+  width: 155px; /* Fixed width to match placeholder */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: var(--color-3);
+  border: none;
+  color: #FFF;
+  height: 50px;
+  border-radius: 50px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0px 4px 15px rgba(7, 89, 133, 0.3);
+  transition: all 0.2s ease;
+}
+
+.cta-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0px 6px 20px rgba(7, 89, 133, 0.4);
+}
+
+/* ── About Section ── */
+.about-section {
+  display: flex;
+  align-items: stretch;
+  background: #F7F3F3;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+/* Left – photo + floating logos */
+.about-left {
+  flex: 0 0 45%;
+  position: relative;
+  display: flex;
   align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
 }
 
-.App-link {
-  color: #61dafb;
+.profile-photo-wrapper {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 600px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+.profile-photo {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-40%, -50%);
+  height: 90%;
+  max-height: 820px;
+  width: auto;
+  object-fit: cover;
+  box-shadow: 10px 0 30px 0 rgba(0, 0, 0, 0.25);
+}
+
+.floating-logo {
+  position: absolute;
+  border-radius: 20px;
+  box-shadow: 5px 0 10px 0 rgba(0, 0, 0, 0.25);
+  object-fit: contain;
+}
+
+.figma-logo {
+  width: 110px;
+  height: 110px;
+  left: 6%;
+  top: 38%;
+  transform: rotate(-12deg);
+  border-radius: 16px;
+}
+
+.ps-logo {
+  width: 100px;
+  height: 98px;
+  right: 6%;
+  top: 30%;
+  transform: rotate(13deg);
+  border-radius: 16px;
+}
+
+.canva-logo {
+  width: 92px;
+  height: 96px;
+  left: 4%;
+  bottom: 16%;
+  transform: rotate(-18deg);
+  border-radius: 16px;
+}
+
+.capcut-logo {
+  width: 90px;
+  height: 86px;
+  right: 8%;
+  bottom: 12%;
+  transform: rotate(26deg);
+  border-radius: 16px;
+}
+
+/* Right – content */
+.about-right {
+  flex: 0 0 55%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 60px 56px 60px 32px;
+  gap: 20px;
+}
+
+/* "Hello !" heading */
+.hello-heading-wrapper {
+  position: relative;
+  width: fit-content;
+}
+
+.hello-heading {
+  font-family: 'Hatsch Sans PERSONAL USE ONLY', -apple-system, Roboto, Helvetica, sans-serif;
+  font-size: clamp(72px, 10vw, 150px);
+  font-weight: 400;
+  line-height: 1;
+  text-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+  background: linear-gradient(180deg, #F0C454 0%, #075985 64%, #F0C454 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hello-underline {
+  display: block;
+  width: 100%;
+  margin-top: -8px;
+}
+
+/* Bio */
+.bio-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.i-am-label {
+  font-family: 'Hatsch Sans PERSONAL USE ONLY', -apple-system, Roboto, Helvetica, sans-serif;
+  font-size: clamp(36px, 4vw, 65px);
+  font-weight: 400;
+  color: #000;
+  text-shadow: 4px 0 6px rgba(0, 0, 0, 0.25);
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.bio-text {
+  font-family: Poppins, -apple-system, Roboto, Helvetica, sans-serif;
+  font-size: clamp(14px, 1.6vw, 25px);
+  font-weight: 400;
+  color: #000;
+  text-align: justify;
+  line-height: 1.5;
+}
+
+.bio-text strong {
+  font-weight: 600;
+}
+
+/* Divider */
+.about-divider {
+  width: 100%;
+  height: 2px;
+  background: #F0C454;
+}
+
+/* Details grid */
+.about-details {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.details-row {
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+}
+
+.detail-col {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.experience-col {
+  flex: 1;
+}
+
+.education-col {
+  flex: 0 0 340px;
+}
+
+.software-col {
+  flex: 1;
+}
+
+.skills-col {
+  flex: 1;
+}
+
+.detail-heading {
+  font-family: 'Hatsch Sans PERSONAL USE ONLY', -apple-system, Roboto, Helvetica, sans-serif;
+  font-size: clamp(16px, 1.8vw, 25px);
+  font-weight: 400;
+  color: #000;
+}
+
+.detail-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.detail-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.detail-dot {
+  width: 7px;
+  height: 7px;
+  background: #000;
+  border-radius: 50%;
+  flex-shrink: 0;
+  margin-top: 6px;
+}
+
+.detail-entry {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.entry-title {
+  font-family: Poppins, -apple-system, Roboto, Helvetica, sans-serif;
+  font-size: clamp(12px, 1.2vw, 17px);
+  font-weight: 600;
+  color: #000;
+  line-height: 1.4;
+}
+
+.entry-subtitle {
+  font-family: Poppins, -apple-system, Roboto, Helvetica, sans-serif;
+  font-size: clamp(12px, 1.2vw, 17px);
+  font-weight: 400;
+  color: #000;
+}
+
+.tools-text {
+  font-family: Poppins, -apple-system, Roboto, Helvetica, sans-serif;
+  font-size: clamp(12px, 1.2vw, 17px);
+  font-weight: 400;
+  color: #000;
+}
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+  .navbar {
+    margin: 16px;
+    padding: 10px 20px;
+    border-radius: 50px;
   }
-  to {
-    transform: rotate(360deg);
+
+  .nav-item {
+    padding: 8px 12px;
+    font-size: 14px;
+  }
+
+  .cta-button {
+    padding: 10px 20px;
+    font-size: 14px;
+  }
+
+  .portfolio-logo {
+    max-width: 100%;
+  }
+
+  .about-section {
+    flex-direction: column;
+  }
+
+  .about-left {
+    flex: unset;
+    min-height: 420px;
+  }
+
+  .profile-photo {
+    height: 380px;
+    transform: translate(-50%, -50%);
+  }
+
+  .about-right {
+    flex: unset;
+    padding: 40px 24px;
+  }
+
+  .details-row {
+    flex-direction: column;
+    gap: 28px;
+  }
+
+  .education-col {
+    flex: unset;
   }
 }

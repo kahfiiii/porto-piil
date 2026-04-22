@@ -1,0 +1,179 @@
+:root {
+  /* ── COLORS ── */
+  --color-1: #f7f3f3;  /* color-1 */
+  --gradient-2: linear-gradient(#f0c454 0%, #075985 64%, #f0c454 100%);  /* gradient-2 */
+  --color-3: #075985;  /* color-3 */
+  --gradient-4: linear-gradient(#f0c454 0%, #075985 50%, #f0c454 100%);  /* gradient-4 */
+  --color-5: #ffffff;  /* color-5 */
+  --color-6: #f0c454;  /* color-6 */
+  --color-7: #000000;  /* color-7 */
+  --gradient-8: linear-gradient(#f0c454 0%, #075985 54%, #f0c454 100%);  /* gradient-8 */
+  --color-9: #d9d9d9;  /* color-9 */
+  --color-10: #cf0000;  /* color-10 */
+  --gradient-11: linear-gradient(#075985 0%, #f7f3f3 100%);  /* gradient-11 */
+  --color-12: #0c1014;  /* color-12 */
+  --gradient-13: linear-gradient(#075985 0%, #ffffff 100%);  /* gradient-13 */
+  --gradient-14: linear-gradient(#f7f3f3 0%, #075985 100%);  /* gradient-14 */
+  --gradient-15: linear-gradient(#f0c454 0%, #075985 60%, #f0c454 100%);  /* gradient-15 */
+  --gradient-16: linear-gradient(#f7f3f3 0%, #f0c454 100%);  /* gradient-16 */
+
+  /* ── TYPOGRAPHY ── */
+  --hatsch-sans-personal-use-only-200-400--font-family: "Hatsch Sans PERSONAL USE ONLY";
+  --hatsch-sans-personal-use-only-200-400--font-size: 200.0px;
+  --hatsch-sans-personal-use-only-200-400--font-weight: 400;
+  --hatsch-sans-personal-use-only-200-400--line-height: normal;
+  --hatsch-sans-personal-use-only-200-400--letter-spacing: normal;
+  --hatsch-sans-personal-use-only-150-400--font-family: "Hatsch Sans PERSONAL USE ONLY";
+  --hatsch-sans-personal-use-only-150-400--font-size: 150.0px;
+  --hatsch-sans-personal-use-only-150-400--font-weight: 400;
+  --hatsch-sans-personal-use-only-150-400--line-height: normal;
+  --hatsch-sans-personal-use-only-150-400--letter-spacing: normal;
+  --poppins-20-300--font-family: "Poppins";
+  --poppins-20-300--font-size: 20.0px;
+  --poppins-20-300--font-weight: 300;
+  --poppins-20-300--line-height: normal;
+  --poppins-20-300--letter-spacing: normal;
+  --poppins-50-800--font-family: "Poppins";
+  --poppins-50-800--font-size: 50.0px;
+  --poppins-50-800--font-weight: 800;
+  --poppins-50-800--line-height: normal;
+  --poppins-50-800--letter-spacing: normal;
+  --poppins-16-600--font-family: "Poppins";
+  --poppins-16-600--font-size: 16.0px;
+  --poppins-16-600--font-weight: 600;
+  --poppins-16-600--line-height: 100%;
+  --poppins-16-600--letter-spacing: normal;
+  --poppins-16-400--font-family: "Poppins";
+  --poppins-16-400--font-size: 16.0px;
+  --poppins-16-400--font-weight: 400;
+  --poppins-16-400--line-height: 100%;
+  --poppins-16-400--letter-spacing: normal;
+  --poppins-16-500--font-family: "Poppins";
+  --poppins-16-500--font-size: 16.0px;
+  --poppins-16-500--font-weight: 500;
+  --poppins-16-500--line-height: 100%;
+  --poppins-16-500--letter-spacing: normal;
+  --hatsch-sans-personal-use-only-65-400--font-family: "Hatsch Sans PERSONAL USE ONLY";
+  --hatsch-sans-personal-use-only-65-400--font-size: 65.0px;
+  --hatsch-sans-personal-use-only-65-400--font-weight: 400;
+  --hatsch-sans-personal-use-only-65-400--line-height: normal;
+  --hatsch-sans-personal-use-only-65-400--letter-spacing: normal;
+  --poppins-25-400--font-family: "Poppins";
+  --poppins-25-400--font-size: 25.0px;
+  --poppins-25-400--font-weight: 400;
+  --poppins-25-400--line-height: normal;
+  --poppins-25-400--letter-spacing: normal;
+  --hatsch-sans-personal-use-only-25-400--font-family: "Hatsch Sans PERSONAL USE ONLY";
+  --hatsch-sans-personal-use-only-25-400--font-size: 25.0px;
+  --hatsch-sans-personal-use-only-25-400--font-weight: 400;
+  --hatsch-sans-personal-use-only-25-400--line-height: normal;
+  --hatsch-sans-personal-use-only-25-400--letter-spacing: normal;
+  --poppins-17-600--font-family: "Poppins";
+  --poppins-17-600--font-size: 17.0px;
+  --poppins-17-600--font-weight: 600;
+  --poppins-17-600--line-height: normal;
+  --poppins-17-600--letter-spacing: normal;
+  --poppins-17-400--font-family: "Poppins";
+  --poppins-17-400--font-size: 17.0px;
+  --poppins-17-400--font-weight: 400;
+  --poppins-17-400--line-height: normal;
+  --poppins-17-400--letter-spacing: normal;
+  --poppins-50-700--font-family: "Poppins";
+  --poppins-50-700--font-size: 50.0px;
+  --poppins-50-700--font-weight: 700;
+  --poppins-50-700--line-height: normal;
+  --poppins-50-700--letter-spacing: normal;
+  --poppins-25-500--font-family: "Poppins";
+  --poppins-25-500--font-size: 25.0px;
+  --poppins-25-500--font-weight: 500;
+  --poppins-25-500--line-height: normal;
+  --poppins-25-500--letter-spacing: normal;
+  --hatsch-sans-personal-use-only-100-400--font-family: "Hatsch Sans PERSONAL USE ONLY";
+  --hatsch-sans-personal-use-only-100-400--font-size: 100.0px;
+  --hatsch-sans-personal-use-only-100-400--font-weight: 400;
+  --hatsch-sans-personal-use-only-100-400--line-height: normal;
+  --hatsch-sans-personal-use-only-100-400--letter-spacing: normal;
+  --beauty-mountains-personal-use-16-400--font-family: "Beauty Mountains Personal Use";
+  --beauty-mountains-personal-use-16-400--font-size: 16.0px;
+  --beauty-mountains-personal-use-16-400--font-weight: 400;
+  --beauty-mountains-personal-use-16-400--line-height: normal;
+  --beauty-mountains-personal-use-16-400--letter-spacing: normal;
+  --beauty-mountains-personal-use-20-400--font-family: "Beauty Mountains Personal Use";
+  --beauty-mountains-personal-use-20-400--font-size: 20.0px;
+  --beauty-mountains-personal-use-20-400--font-weight: 400;
+  --beauty-mountains-personal-use-20-400--line-height: normal;
+  --beauty-mountains-personal-use-20-400--letter-spacing: normal;
+  --poppins-48-500--font-family: "Poppins";
+  --poppins-48-500--font-size: 48.0px;
+  --poppins-48-500--font-weight: 500;
+  --poppins-48-500--line-height: normal;
+  --poppins-48-500--letter-spacing: normal;
+  --hatsch-sans-personal-use-only-92-400--font-family: "Hatsch Sans PERSONAL USE ONLY";
+  --hatsch-sans-personal-use-only-92-400--font-size: 92.0px;
+  --hatsch-sans-personal-use-only-92-400--font-weight: 400;
+  --hatsch-sans-personal-use-only-92-400--line-height: normal;
+  --hatsch-sans-personal-use-only-92-400--letter-spacing: normal;
+  --hatsch-sans-personal-use-only-32-400--font-family: "Hatsch Sans PERSONAL USE ONLY";
+  --hatsch-sans-personal-use-only-32-400--font-size: 32.0px;
+  --hatsch-sans-personal-use-only-32-400--font-weight: 400;
+  --hatsch-sans-personal-use-only-32-400--line-height: normal;
+  --hatsch-sans-personal-use-only-32-400--letter-spacing: normal;
+  --poppins-28-500--font-family: "Poppins";
+  --poppins-28-500--font-size: 28.0px;
+  --poppins-28-500--font-weight: 500;
+  --poppins-28-500--line-height: normal;
+  --poppins-28-500--letter-spacing: normal;
+  --poppins-16-700--font-family: "Poppins";
+  --poppins-16-700--font-size: 16.0px;
+  --poppins-16-700--font-weight: 700;
+  --poppins-16-700--line-height: 100%;
+  --poppins-16-700--letter-spacing: normal;
+  --poppins-28-700--font-family: "Poppins";
+  --poppins-28-700--font-size: 28.0px;
+  --poppins-28-700--font-weight: 700;
+  --poppins-28-700--line-height: normal;
+  --poppins-28-700--letter-spacing: normal;
+  --hatsch-sans-personal-use-only-24-400--font-family: "Hatsch Sans PERSONAL USE ONLY";
+  --hatsch-sans-personal-use-only-24-400--font-size: 24.0px;
+  --hatsch-sans-personal-use-only-24-400--font-weight: 400;
+  --hatsch-sans-personal-use-only-24-400--line-height: 95%;
+  --hatsch-sans-personal-use-only-24-400--letter-spacing: normal;
+  --poppins-18-500--font-family: "Poppins";
+  --poppins-18-500--font-size: 18.0px;
+  --poppins-18-500--font-weight: 500;
+  --poppins-18-500--line-height: 100%;
+  --poppins-18-500--letter-spacing: normal;
+
+  /* ── EFFECTS / SHADOWS ── */
+
+  /* ── SPACING SCALE (auto-detected) ── */
+  --spacing-2: 2px;
+  --spacing-4: 4px;
+  --spacing-10: 10px;
+  --spacing-11: 11px;
+  --spacing-12: 12px;
+  --spacing-13: 13px;
+  --spacing-14: 14px;
+  --spacing-20: 20px;
+  --spacing-24: 24px;
+  --spacing-25: 25px;
+  --spacing-30: 30px;
+  --spacing-32: 32px;
+  --spacing-37: 37px;
+  --spacing-40: 40px;
+  --spacing-45: 45px;
+  --spacing-60: 60px;
+  --spacing-163: 163px;
+
+  /* ── BORDER RADIUS (auto-detected) ── */
+  --radius-5: 5px;
+  --radius-12: 12px;
+  --radius-16: 16px;
+  --radius-17: 17px;
+  --radius-20: 20px;
+  --radius-24: 24px;
+  --radius-30: 30px;
+  --radius-32: 32px;
+  --radius-40: 40px;
+  --radius-100: 100px;
+}
