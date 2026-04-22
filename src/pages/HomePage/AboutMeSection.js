@@ -2,6 +2,10 @@ import React from 'react';
 import './AboutMeSection.css';
 
 const AboutMeSection = () => {
+  const profilePhotoStyle = {
+    background: `url(/me.png) lightgray 50% / cover no-repeat`,
+  };
+
   return (
     <section className="about-me-section">
       <div className="about-me-container">
@@ -9,7 +13,7 @@ const AboutMeSection = () => {
         <div className="about-me-left">
           <div className="photo-wrapper">
             {/* Actual Profile Photo */}
-            <div className="profile-photo-placeholder">
+            <div className="profile-photo-placeholder" style={profilePhotoStyle}>
               <img src="/me.png" alt="Gavril" className="profile-img" />
             </div>
             
